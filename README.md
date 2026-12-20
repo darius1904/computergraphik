@@ -31,3 +31,7 @@ For a quick check with GCC alone, compile the same example directly.
 g++ -std=c++17 aufgaben_blatt_01/aufgabe_1/code/01_simple_functions.cpp -o circle
 ./circle
 ```
+
+## Reading the ray tracer
+
+Sheet 04 traces rays through the scene and targets a file named `result.ppm`. Compare the [lighting calculations](aufgabe_4/code/main.cpp) with the [reference image](aufgabe_4/referenz-hd.png). The current source fails to compile with GCC because it accesses named fields such as `k_a` on a `std::tuple`. Use sheet 01 above for a working first build.
